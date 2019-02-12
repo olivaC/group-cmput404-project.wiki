@@ -1,11 +1,7 @@
 # Author
-|   |   |   |
-|---|---|---|
-|   |   |   |
-|   |   |   |
-As an author I want to make posts.
-As an author, posts I create can link to images.
-As a server admin, images can be hosted on my server.
+1. - [ ] As an author I want to make posts.
+1. - [ ] As an author, posts I create can link to images.
+1. - [ ] As a server admin, images can be hosted on my server.
 1. - [ ] As an author, posts I create be private to me
 1. - [ ] As an author, posts I create be private to another author
 1. - [ ] As an author, posts I create be private to my friends
