@@ -22,9 +22,11 @@ text: TextField()
 
 ```
 # Comments
+```
 post: ForeignKey(Post)
 commenter: ForeignKey(Author)
 text: TextField()
+```
 
 # Server
 ```
