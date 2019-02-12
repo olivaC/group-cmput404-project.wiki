@@ -9,13 +9,22 @@ github_url: CharField()
 ```
 requester: ForeignKey(Author)
 requestee: ForeignKey(Author)
+dateCreated: DateTimeField(auto_now_add=True)
 status: BooleanField(default=False)
 acknowledged: BooleanField(default=False)
   * If acknowledged == True, hide friend request.
 ```
+# Friends
+```
+dateCreated: DateTimeField(auto_now_add=True)
+author: ForeignKey(Author)
+friend: ForeignKey(Author)
+```
+
 # Post
 ```
 author: ForeignKey(Author)
+dateCreated: DateTimeField(auto_now_add=True)
 private: BooleanField(default=True)
    * US Author 9 - "Can be public"
 text: TextField()
@@ -24,6 +33,7 @@ text: TextField()
 # Comments
 ```
 post: ForeignKey(Post)
+dateCreated: DateTime(default=DateTime.now())
 commenter: ForeignKey(Author)
 text: TextField()
 ```
