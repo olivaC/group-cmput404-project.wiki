@@ -1,7 +1,6 @@
 # Author
 1. - [ ] As an author I want to make posts.
 1. - [ ] As an author, posts I create can link to images.
-1. - [ ] As a server admin, images can be hosted on my server.
 1. - [ ] As an author, posts I create be private to me
 1. - [ ] As an author, posts I create be private to another author
 1. - [ ] As an author, posts I create be private to my friends
@@ -30,6 +29,7 @@
 1. - [ ] As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
 
 # Server Admin
+1. - [ ] As a server admin, images can be hosted on my server.
 1. - [ ] As a server admin, I want to host multiple authors on my server
 1. - [ ] As a server admin, I want to share or not share posts with users on other servers.
 1. - [ ] As a server admin, I want to share or not share images with users on other servers.
