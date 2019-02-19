@@ -1,8 +1,10 @@
 # Author
 ```
 user: OneToOneField(User)
-    * Use the Django User model
-github_url: CharField()
+    * Use the Django User model if a local user
+username: CharField()
+host_url: UrlField()
+github_url: UrlField() # optional
 
 ```
 # FriendRequests
