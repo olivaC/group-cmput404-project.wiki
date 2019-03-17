@@ -24,7 +24,7 @@
 1. - [ ] As an author, my server will know about my friends
 1. - [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 1. - [ ] As an author, I want to know if I have friend requests.
-1. - [ ] As an author I should be able to browse the public posts of everyone
+1. - [x] As an author I should be able to browse the public posts of everyone
 1. - [ ] As an author I should be able to browse the posts of others depending on my status
 1. - [ ] As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
 
