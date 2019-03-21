@@ -21,7 +21,7 @@
 1. - [x] As an author, I want to be able to use my web-browser to manage my profile
 1. - [x] As an author, I want to be able to use my web-browser to manage/author my posts
 1. - [x] As an author, other authors cannot modify my data
-1. - [ ] As an author, I want to comment on posts that I can access
+1. - [x] As an author, I want to comment on posts that I can access
 1. - [x] As an author, my server will know about my friends
 1. - [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 1. - [x] As an author, I want to know if I have friend requests.
