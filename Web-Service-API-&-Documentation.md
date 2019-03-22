@@ -45,8 +45,9 @@ All authenticated Authors' posts.
 
 
 ## /api/posts/{post_uuid}
+[GET, DELETE]
 
-Single post view.
+Single post view if the currently authenticated author is the author of the post.
 Can only view if authenticated or visible to author. Still need to implement visibility for other authors.
 
 ## /post/{post_uuid}
