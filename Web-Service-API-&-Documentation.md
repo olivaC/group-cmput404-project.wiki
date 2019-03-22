@@ -93,5 +93,20 @@ Returns Empty or Error
 POST:
 - author_uuid: UUID/String 
 
+## api/friends/
+[GET]
+
+Returns all authors the currently authenticated author is mutual friends with.
+
+## api/following/
+[GET]
+
+Returns all authors the currently authenticated author is following.
+
+## api/followers/
+[GET]
+
+Returns all authors following the currently authenticated author.
+
 
 
