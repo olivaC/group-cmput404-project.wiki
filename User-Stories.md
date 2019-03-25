@@ -2,9 +2,9 @@
 1. - [x] As an author I want to make posts.
 1. - [ ] As an author, posts I create can link to images.
 1. - [x] As an author, posts I create be private to me
-1. - [x] As an author, posts I create be private to another author
+1. - [ ] As an author, posts I create be private to another author
 1. - [x] As an author, posts I create be private to my friends
-1. - [x] As an author, posts I create be private to friends of friends
+1. - [ ] As an author, posts I create be private to friends of friends
 1. - [x] As an author, posts I create be private to only friends on my host
 1. - [x] As an author, posts I create can be public
 1. - [x] As an author, posts I make can be in simple plain text
@@ -23,7 +23,7 @@
 1. - [x] As an author, other authors cannot modify my data
 1. - [x] As an author, I want to comment on posts that I can access
 1. - [x] As an author, my server will know about my friends
-1. - [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
+1. - [x] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 1. - [x] As an author, I want to know if I have friend requests.
 1. - [x] As an author I should be able to browse the public posts of everyone
 1. - [ ] As an author I should be able to browse the posts of others depending on my status
@@ -35,7 +35,7 @@
 1. - [ ] As a server admin, I want to share or not share posts with users on other servers.
 1. - [ ] As a server admin, I want to share or not share images with users on other servers.
 1. - [x] As a server admin, I want to be able add, modify, and remove authors.
-1. - [ ] As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
+1. - [x] As a server admin, I want to be able to allow users to sign up but require my OK to finally be on my server
 1. - [ ] As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
 1. - [ ] As a server admin, I want a restful interface for most operations
 1. - [ ] As a server admin, I want to be able to add nodes to share with
