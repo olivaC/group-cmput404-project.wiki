@@ -30,7 +30,7 @@
 1. - [x] As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
 
 # Server Admin
-1. - [ ] As a server admin, images can be hosted on my server.
+1. - [x] As a server admin, images can be hosted on my server.
 1. - [x] As a server admin, I want to host multiple authors on my server
 1. - [ ] As a server admin, I want to share or not share posts with users on other servers.
 1. - [ ] As a server admin, I want to share or not share images with users on other servers.
