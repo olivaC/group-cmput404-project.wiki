@@ -4,11 +4,11 @@
 1. - [x] As an author, posts I create be private to me
 1. - [ ] As an author, posts I create be private to another author
 1. - [x] As an author, posts I create be private to my friends
-1. - [ ] As an author, posts I create be private to friends of friends
+1. - [x] As an author, posts I create be private to friends of friends
 1. - [x] As an author, posts I create be private to only friends on my host
 1. - [x] As an author, posts I create can be public
 1. - [x] As an author, posts I make can be in simple plain text
-1. - [ ] As an author, posts I make can be in markdown (commonMark is good)
+1. - [x] As an author, posts I make can be in markdown (commonMark is good)
 1. - [x] As an author, I want a consistent identity per server
 1. - [ ] As an author, I want to pull in my github activity to my “stream”
 1. - [x] As an author, I want to post posts to my “stream”
