@@ -24,7 +24,7 @@ POST:
 
 # Post
 
-## /api/posts/
+## /api/posts
 [GET, POST, PATCH, PUT]
 
 If logged in or authenticated: All public posts on the server + authenticated author's posts
@@ -64,6 +64,13 @@ Return 404 if not unlisted.
 
 GET: View all comments for a post.
 POST: Add a comment to post if the current user is authenticated. 
+
+# Friend
+## api/author/{author_uuid}/friends
+
+## api/author/{author_uuid/friends/
+
+## api/author/{author_uuid}/friends/{author_uuid2}
 
 # Friend Request
 
