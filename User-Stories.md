@@ -10,7 +10,7 @@
 1. - [x] As an author, posts I make can be in simple plain text
 1. - [x] As an author, posts I make can be in markdown (commonMark is good)
 1. - [x] As an author, I want a consistent identity per server
-1. - [ ] **As an author, I want to pull in my github activity to my “stream”**
+1. - [x] As an author, I want to pull in my github activity to my “stream”
 1. - [x] As an author, I want to post posts to my “stream”
 1. - [x] As an author, I want to delete my own posts.
 1. - [x] As an author, I want to befriend local authors
