@@ -216,7 +216,7 @@ Return 404 if not unlisted.
 
 # Comment
 
-## /api/post/{post_uuid}/comment
+## /api/post/{post_uuid}/comments
 [GET]
 
 GET: View all comments for a post.
