@@ -286,7 +286,7 @@ Checks if two local friends are friends
 
 # Friend Request
 
-## api/following/{author_uuid}/
+## api/author/{author_uuid}/following
 [GET]  
 [LOCAL]
 
