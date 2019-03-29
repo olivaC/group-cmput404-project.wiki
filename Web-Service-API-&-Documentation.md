@@ -8,7 +8,7 @@
 # Author
 
 ## /api/author/{author_uuid}
-[GET]
+[GET]  
 [REMOTE, LOCAL]
 
 View author profile.
@@ -35,7 +35,7 @@ View author profile.
 
 
 ## /api/author/
-[GET]
+[GET]  
 [REMOTE, LOCAL]
 
 View all active local Authors in our system.
@@ -64,18 +64,10 @@ View all active local Authors in our system.
 # Post
 
 ## /api/posts
-[GET, POST, PATCH, PUT]
+[GET]  
+[REMOTE, LOCAL]
 
-If logged in or authenticated: All public posts on the server + authenticated author's posts
-Not logged in or no authentication header: All public posts on the server.
-
-POST/PUT/PATCH: 
-- title: Text
-- content: Text
-- description: Text
-- contentType: Text
-- visibility: Text
-- unlisted: Boolean
+All public posts on the server.
 
 
 ## /api/author/posts
@@ -83,12 +75,134 @@ POST/PUT/PATCH:
 
 All authenticated Authors' posts.
 
+```
+{
+    "query": "posts",
+    "posts": [
+        {
+            "author": {
+                "id": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+                "host": "https://young-plains-33934.herokuapp.com/api/",
+                "displayName": "johndoe",
+                "github": null,
+                "url": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+                "firstName": "john",
+                "lastName": "doe"
+            },
+            "title": "title",
+            "description": "what is description for?",
+            "contentType": "text/plain",
+            "content": "contents adskj fdslajf sdakljf dsa",
+            "published": "2019-03-22T00:49:44.328510Z",
+            "visibility": "PUBLIC",
+            "unlisted": false,
+            "id": "53ec6f9a-2148-465e-988b-9534315ec94d",
+            "comments": []
+        },
+        {
+            "author": {
+                "id": "https://young-plains-33934.herokuapp.com/api/author/f4f392b8-3dd5-453e-8abb-395c82a5c1c4",
+                "host": "https://young-plains-33934.herokuapp.com/api/",
+                "displayName": "carrol",
+                "github": "https://github.com/carrolji",
+                "url": "https://young-plains-33934.herokuapp.com/api/author/f4f392b8-3dd5-453e-8abb-395c82a5c1c4",
+                "firstName": "carrol",
+                "lastName": "jirakul",
+                "bio": "hi"
+            },
+            "title": "Public post",
+            "description": "test",
+            "contentType": "text/plain",
+            "content": "test",
+            "published": "2019-03-21T23:55:34.948678Z",
+            "visibility": "PUBLIC",
+            "unlisted": false,
+            "id": "b701f3f5-2c04-4c47-981b-03443815d1fa",
+            "comments": []
+        },
+       ...
+   }
+}
+```
 
 ## /api/posts/{post_uuid}
-[GET, DELETE]
+[GET]
 
-Single post view if the currently authenticated author is the author of the post.
-Can only view if authenticated or visible to author. Still need to implement visibility for other authors.
+Single post view.
+
+```
+{
+    "query": "posts",
+    "posts": [
+        {
+            "author": {
+                "id": "https://young-plains-33934.herokuapp.com/api/author/275b2c25-ea14-44e3-8e6a-35ed94abcd62",
+                "host": "https://young-plains-33934.herokuapp.com/api/",
+                "displayName": "JaneD",
+                "github": null,
+                "url": "https://young-plains-33934.herokuapp.com/api/author/275b2c25-ea14-44e3-8e6a-35ed94abcd62",
+                "firstName": "Jane",
+                "lastName": "D"
+            },
+            "title": "First Public Post",
+            "description": "Everyone should see",
+            "contentType": "text/plain",
+            "content": "Everyone should be able to see this when they first register and log in even if they aren't friends with me. Leave a comment if you can see it!",
+            "published": "2019-03-21T17:37:36.713114Z",
+            "visibility": "PUBLIC",
+            "unlisted": false,
+            "id": "b9f9713b-ab5a-480b-b245-49567aaf3c9d",
+            "comments": [
+                {
+                    "author": {
+                        "id": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+                        "host": "https://young-plains-33934.herokuapp.com/api/",
+                        "displayName": "johndoe",
+                        "github": null,
+                        "url": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+                        "firstName": "john",
+                        "lastName": "doe"
+                    },
+                    "comment": "yep",
+                    "contentType": "text/plain",
+                    "published": "2019-03-21T21:31:01.036117Z",
+                    "id": "8df55396-41da-42b1-b97b-6e8d72dcb9b0"
+                },
+                {
+                    "author": {
+                        "id": "https://young-plains-33934.herokuapp.com/api/author/cbe78c8a-2131-43bd-a41d-15dfbafe1966",
+                        "host": "https://young-plains-33934.herokuapp.com/api/",
+                        "displayName": "Cosh_",
+                        "github": null,
+                        "url": "https://young-plains-33934.herokuapp.com/api/author/cbe78c8a-2131-43bd-a41d-15dfbafe1966",
+                        "firstName": "Wilton",
+                        "lastName": "W"
+                    },
+                    "comment": "Same",
+                    "contentType": "text/plain",
+                    "published": "2019-03-21T18:59:29.547073Z",
+                    "id": "a95aa6fe-2008-4dab-9f0d-2f7cc7bfa68d"
+                },
+                {
+                    "author": {
+                        "id": "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e",
+                        "host": "https://young-plains-33934.herokuapp.com/api/",
+                        "displayName": "A_zverev",
+                        "github": null,
+                        "url": "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e",
+                        "firstName": "Alex",
+                        "lastName": "Zverev"
+                    },
+                    "comment": "I can see it too :)",
+                    "contentType": "text/plain",
+                    "published": "2019-03-21T17:38:35.225885Z",
+                    "id": "41a46990-066a-4faa-9358-f9de1d1e2787"
+                },
+            ]
+        }
+    ]
+}
+```
 
 ## /post/{post_uuid}
 [GET]
