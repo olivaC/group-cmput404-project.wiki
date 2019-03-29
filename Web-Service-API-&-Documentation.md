@@ -78,7 +78,7 @@ POST/PUT/PATCH:
 - unlisted: Boolean
 
 
-## /api/author-posts/
+## /api/author/posts
 [GET, POST, PATCH, PUT]
 
 All authenticated Authors' posts.
@@ -99,7 +99,7 @@ Return 404 if not unlisted.
 # Comment
 
 ## /api/post/{post_uuid}/comment
-[GET, POST]
+[GET]
 
 GET: View all comments for a post.
 POST: Add a comment to post if the current user is authenticated. 
@@ -130,30 +130,6 @@ Returns an Author UUID if that Author is following the authenticated user.
 [GET]
 
 Returns an Author UUID if both authors are mutual friends. If they are not mutual friends return empty.
-
-## api/unfollow/{author_uuid}/
-[POST]
-
-Unfollows another author, and removes from their Friend list if they are mutual friends.
-Returns Empty or Error
-
-POST:
-- author_uuid: UUID/String 
-
-## api/friends/
-[GET]
-
-Returns all authors the currently authenticated author is mutual friends with.
-
-## api/following/
-[GET]
-
-Returns all authors the currently authenticated author is following.
-
-## api/followers/
-[GET]
-
-Returns all authors following the currently authenticated author.
 
 
 
