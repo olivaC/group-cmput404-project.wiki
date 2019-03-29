@@ -217,7 +217,8 @@ Return 404 if not unlisted.
 # Comment
 
 ## /api/post/{post_uuid}/comments
-[GET]
+[GET]  
+[REMOTE, LOCAL]
 
 GET: View all comments for a post.
 POST: Add a comment to post if the current user is authenticated. 
