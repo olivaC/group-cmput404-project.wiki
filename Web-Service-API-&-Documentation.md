@@ -293,13 +293,6 @@ Checks if two local friends are friends
 Returns an Author UUID if that Author is following the authenticated user.
 * Only works for locally authenticated users. 
 
-## api/following/friend/{author_uuid}/
-[GET]  
-[LOCAL]
-
-Returns an Author UUID if both authors are mutual friends. If they are not mutual friends return empty.
-* Only works for locally authenticated users. 
-
 
 
 
