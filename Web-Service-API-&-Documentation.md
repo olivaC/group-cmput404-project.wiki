@@ -104,6 +104,30 @@ Return 404 if not unlisted.
 GET: View all comments for a post.
 POST: Add a comment to post if the current user is authenticated. 
 
+```
+{
+    "query": "comments",
+    "comments": [
+        {
+            "author": {
+                "id": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+                "host": "https://young-plains-33934.herokuapp.com/api/",
+                "displayName": "johndoe",
+                "github": null,
+                "url": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+                "firstName": "john",
+                "lastName": "doe"
+            },
+            "comment": "yep",
+            "contentType": "text/plain",
+            "published": "2019-03-21T21:31:01.036117Z",
+            "id": "8df55396-41da-42b1-b97b-6e8d72dcb9b0"
+        },
+     ...
+    ]
+}
+```
+
 # Friend
 ## api/author/{author_uuid}/friends
 
