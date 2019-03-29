@@ -1,6 +1,6 @@
 # Author
 1. - [x] As an author I want to make posts.
-1. - [ ] **As an author, posts I create can link to images.**
+1. - [x] As an author, posts I create can link to images.
 1. - [x] As an author, posts I create be private to me
 1. - [ ] **As an author, posts I create be private to another author**
 1. - [x] As an author, posts I create be private to my friends
@@ -15,7 +15,7 @@
 1. - [x] As an author, I want to delete my own posts.
 1. - [x] As an author, I want to befriend local authors
 1. - [ ] **As an author, I want to befriend remote authors**
-1. - [ ] **As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.**
+1. - [x] As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
 1. - [x] As an author, I want un-befriend local authors
 1. - [ ] **As an author, I want un-befriend remote authors**
 1. - [x] As an author, I want to be able to use my web-browser to manage my profile
