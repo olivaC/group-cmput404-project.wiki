@@ -73,9 +73,11 @@ All public posts on the server.
 
 
 ## /api/author/posts
-[GET, POST, PATCH, PUT]
+[GET]
 
 All authenticated Authors' posts.
+
+**If a remote user, send the request header**  ```X-AUTHOR-ID:{AUTHOR_UUID}``` 
 
 ```
 {
