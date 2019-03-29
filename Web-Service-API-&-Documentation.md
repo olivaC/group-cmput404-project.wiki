@@ -126,7 +126,8 @@ All authenticated Authors' posts.
 ```
 
 ## /api/posts/{post_uuid}
-[GET]
+[GET]  
+[REMOTE, LOCAL]
 
 Single post view.
 
@@ -205,7 +206,8 @@ Single post view.
 ```
 
 ## /post/{post_uuid}
-[GET]
+[GET]  
+[LOCAL]
 
 Returns JSON representation of an unlisted post. Visible to the public. 
 Return 404 if not unlisted. 
@@ -244,30 +246,45 @@ POST: Add a comment to post if the current user is authenticated.
 
 # Friend
 ## api/author/{author_uuid}/friends
+[GET]  
+[REMOTE, LOCAL]
 
-## api/author/{author_uuid/friends/
+All author's friends.
+
+```
+{
+    "query": "friends",
+    "author": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a",
+    "friends": [
+        "https://young-plains-33934.herokuapp.com/api/author/275b2c25-ea14-44e3-8e6a-35ed94abcd62",
+        "https://young-plains-33934.herokuapp.com/api/author/b69bdc7a-ca04-48b6-be45-081244ad3109",
+        "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e"
+    ],
+    "count": 3
+}
+```
 
 ## api/author/{author_uuid}/friends/{author_uuid2}
+[GET]
+[REMOTE, LOCAL]
+
+Checks if two local friends are friends
+* Only works for local users, remote users not implemented yet. 
 
 # Friend Request
-
-## api/follow-request/
-[GET, POST, DELETE]
-
-Follows another user and checks for a mutual follow and also unfollow.
-
-POST: author, friend
-DELETE: ID
 
 ## api/following/{author_uuid}/
 [GET]
 
 Returns an Author UUID if that Author is following the authenticated user.
+* Only works for locally authenticated users. 
 
 ## api/following/friend/{author_uuid}/
 [GET]
 
 Returns an Author UUID if both authors are mutual friends. If they are not mutual friends return empty.
+* Only works for locally authenticated users. 
+
 
 
 
