@@ -223,7 +223,6 @@ Return 404 if not unlisted.
 [REMOTE, LOCAL]
 
 GET: View all comments for a post.
-POST: Add a comment to post if the current user is authenticated. 
 
 ```
 {
@@ -270,7 +269,7 @@ All author's friends.
 ```
 
 ## api/author/{author_uuid}/friends/{author_uuid2}
-[GET]
+[GET]  
 [REMOTE, LOCAL]
 
 Checks if two local friends are friends
