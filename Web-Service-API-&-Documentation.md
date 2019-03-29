@@ -3,7 +3,9 @@
 - [Comment](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#comment)
 - [Friend Request/Following](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#friend-request)
 
-# All API requests need Basic Authentication or Session Authentication (If a user in our system)
+### **__All API requests need Basic Authentication or Session Authentication (If a user in our system)__**  
+**[REMOTE]**: Another server using Basic Authentication from credentials created by an Admin.  
+**[LOCAL]**: An actual user logged in to the system using an authenticated account.
 
 # Author
 
