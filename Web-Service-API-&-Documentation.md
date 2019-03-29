@@ -3,24 +3,63 @@
 - [Comment](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#comment)
 - [Friend Request/Following](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#friend-request)
 
+# All API requests need Basic Authentication or Session Authentication (If a user in our system)
+
 # Author
 
 ## /api/author/{author_uuid}
 [GET]
+[REMOTE, LOCAL]
 
-View author profile. Visible to public.
+View author profile.
+
+```
+{
+    "id": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+    "host": "https://young-plains-33934.herokuapp.com/api/",
+    "displayName": "johndoe",
+    "github": null,
+    "url": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+    "firstName": "john",
+    "lastName": "doe",
+    "friends": [
+        {
+            "id": "https://young-plains-33934.herokuapp.com/api/f4f392b8-3dd5-453e-8abb-395c82a5c1c4",
+            "host": "https://young-plains-33934.herokuapp.com",
+            "displayName": "carrol",
+            "url": "https://young-plains-33934.herokuapp.com/api/f4f392b8-3dd5-453e-8abb-395c82a5c1c4"
+        }
+    ]
+}
+```
+
 
 ## /api/author/
-[GET, POST]
+[GET]
+[REMOTE, LOCAL]
 
-View currently authenticated Author's profile.
+View all active local Authors in our system.
 
-POST:
-- username: Text
-- bio: Text
-- github_url: Text
-- first_name: Text
-- last_name: Text
+```
+{
+    "author": [
+        {
+            "id": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a",
+            "host": "https://young-plains-33934.herokuapp.com/api/",
+            "displayName": "Prince123",
+            "url": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a"
+        },
+        {
+            "id": "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e",
+            "host": "https://young-plains-33934.herokuapp.com/api/",
+            "displayName": "A_zverev",
+            "url": "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e"
+        },
+    ...
+   ]
+}
+```
+
 
 # Post
 
