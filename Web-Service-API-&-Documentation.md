@@ -271,16 +271,29 @@ All author's friends.
 Checks if two local friends are friends
 * Only works for local users, remote users not implemented yet. 
 
+```
+{
+    "query": "friends",
+    "friends": true,
+    "authors": [
+        "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a",
+        "https://young-plains-33934.herokuapp.com/api/author/275b2c25-ea14-44e3-8e6a-35ed94abcd62"
+    ]
+}
+```
+
 # Friend Request
 
 ## api/following/{author_uuid}/
-[GET]
+[GET]  
+[LOCAL]
 
 Returns an Author UUID if that Author is following the authenticated user.
 * Only works for locally authenticated users. 
 
 ## api/following/friend/{author_uuid}/
-[GET]
+[GET]  
+[LOCAL]
 
 Returns an Author UUID if both authors are mutual friends. If they are not mutual friends return empty.
 * Only works for locally authenticated users. 
