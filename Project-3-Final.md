@@ -1,3 +1,4 @@
+20 marks  
 - [ ] **Code Base 3 marks**  
 * Excellent 3: Excellent effort. Relatively consistent. At least 90% of requirements implemented. Clean code   
 * Good 2: Good quality. Some inconsistency. About 90% of requirements implemented.  
