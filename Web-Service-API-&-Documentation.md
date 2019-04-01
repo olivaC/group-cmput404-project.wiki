@@ -1,3 +1,6 @@
+# Webservice URL: {service}
+ ```https://young-plains-33934.herokuapp.com/api/```
+ 
 - [Author](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#author)
 - [Post](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#post)
 - [Comment](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#comment)
@@ -9,13 +12,35 @@
 
 # Author
 
-## /api/author/{author_uuid}
-[GET]  
-[REMOTE, LOCAL]
-
-View author profile.
+| Request  | Type  | Description |
+|---|---|---|
+|```{service}/author/``` | GET | Shows list of all authors in the system|
+|```{service}/author/{author_uuid}```|GET|Shows an author's profile |
 
 ```
+{service}/author/
+
+{
+    "author": [
+        {
+            "id": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a",
+            "host": "https://young-plains-33934.herokuapp.com/api/",
+            "displayName": "Prince123",
+            "url": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a"
+        },
+        {
+            "id": "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e",
+            "host": "https://young-plains-33934.herokuapp.com/api/",
+            "displayName": "A_zverev",
+            "url": "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e"
+        },
+    ...
+   ]
+}
+```
+```
+{service}/author/{author_uuid}
+
 {
     "id": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
     "host": "https://young-plains-33934.herokuapp.com/api/",
