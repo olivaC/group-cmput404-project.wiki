@@ -1,4 +1,27 @@
-# Webservice URL: {service}
+# Documentation
+
+## Server Admin
+
+###  Adding a Remote Server 
+
+- On Django admin add a new user for the remote server.
+- Go to Authors and delete the author connected to the user. 
+- Go to Servers and create a new Server.
+    - ```Hostname:``` is the web service of the remote server 
+    - ```User:``` is the User model that a remote server uses to connect.
+    - ```Username:``` is the remote server's credentials to connect to their server using Basic Auth.
+        - Leave this empty if you don't want to connect to their server.
+    - ```Password:``` is the remote server's credentials to connect to their server using Basic Auth.
+        - Leave this empty if you don't want to connect to their server. 
+- Save
+
+### Limit Remote Server Access
+
+- Go to Users and uncheck the ```Active``` field for the remote server.
+- Save
+
+# Web Service API
+**Webservice URL: {service}**  
  ```https://young-plains-33934.herokuapp.com/api/```
  
 - [Author](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#author)
@@ -10,7 +33,7 @@
 **[REMOTE]**: Another server using Basic Authentication from credentials created by an Admin.  
 **[LOCAL]**: An actual user logged in to the system using an authenticated account.
 
-# Author
+## Author
 
 | Request  | Type  | Description |
 |---|---|---|
@@ -60,7 +83,7 @@
 }
 ```
 
-# Post
+## Post
 
 | Request  | Type  | Description |
 |---|---|---|
