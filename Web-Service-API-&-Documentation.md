@@ -11,7 +11,7 @@
 
 ## Server Admin
 
-## Authorizing New Local Users
+### Authorizing New Local Users
 - On Django Admin find the new user.
 - Go to Users and check the ```Active``` field for the remote server.
 - Save
