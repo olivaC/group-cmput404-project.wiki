@@ -38,8 +38,8 @@
 1. - [x] As a server admin, I want to be able to allow users to sign up but require my OK to finally be on my server
 1. - [ ] As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
 1. - [ ] As a server admin, I want a restful interface for most operations
-1. - [ ] As a server admin, I want to be able to add nodes to share with
-1. - [ ] As a server admin, I want to be able to remove nodes and stop sharing with them.
+1. - [x] As a server admin, I want to be able to add nodes to share with
+1. - [x] As a server admin, I want to be able to remove nodes and stop sharing with them.
 1. - [ ] As a server admin, I can limit nodes connecting to me via authentication.
-1. - [ ] As a server admin, node to node connections can be authenticated with HTTP Basic Auth
+1. - [x] As a server admin, node to node connections can be authenticated with HTTP Basic Auth
 1. - [ ] As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
