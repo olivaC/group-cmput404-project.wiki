@@ -28,6 +28,10 @@
 - Go to Users and uncheck the ```Active``` field for the remote server.
 - Save
 
+### Remove Remote Server Access
+- Go to Users and delete the user for the remote server.
+
+
 # Web Service API
 **Webservice URL: {service}**  
  ```https://young-plains-33934.herokuapp.com/api/```
