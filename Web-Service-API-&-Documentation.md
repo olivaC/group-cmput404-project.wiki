@@ -7,6 +7,7 @@
 * [Web Service API](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#web-service-api)
     * [Author](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#author)
     * [Post](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#post)
+    * [Comment](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#comment)
 
 # Documentation
 
