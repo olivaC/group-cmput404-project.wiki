@@ -8,6 +8,7 @@
     * [Author](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#author)
     * [Post](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#post)
     * [Comment](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#comment)
+    * [Friend](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#friend)
 
 # Documentation
 
@@ -44,10 +45,11 @@
 **Webservice URL: {service}**  
  ```https://young-plains-33934.herokuapp.com/api/```
  
-- [Author](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#author)
-- [Post](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#post)
-- [Comment](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#comment)
-- [Friend Request/Following](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#friend-request)
+* [Author](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#author)
+* [Post](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#post)
+* [Comment](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#comment)
+* [Friend](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#friend)
+
 
 ### **__All API requests need Basic Authentication or Session Authentication (If a user in our system)__**  
 **[REMOTE]**: Another server using Basic Authentication from credentials created by an Admin.  
@@ -55,10 +57,10 @@
 
 ## Author
 
-| Request  | Type  | Description |
-|---|---|---|
-|```{service}/author/``` | GET | Shows list of all authors in the system|
-|```{service}/author/{author_uuid}```|GET|Shows an author's profile |
+| Request  | Type  | Description |Active
+|---|---|---|---|
+|```{service}/author/``` | GET | Shows list of all authors in the system|✓|
+|```{service}/author/{author_uuid}```|GET|Shows an author's profile |✓|
 
 ```
 {service}/author/
@@ -105,13 +107,13 @@
 
 ## Post
 
-| Request  | Type  | Description |
-|---|---|---|
-|```{service}/posts``` | GET | As a local author, see all public and foreign public posts. As a remote user, only see the public posts locally on the server.|
-|```{service}/posts/{Post_UUID}``` | GET | View a single post.|
-|```{service}/posts/{Post_UUID}``` | PUT | Update a single post if the original author, or create post if Post_UUID doesn't exist.|
-|```{service}/posts``` | POST | Post as a local author|
-|```{service}/author/posts``` | GET | Get all posts as an authenticated author. If a remote user, send the request header ```X-AUTHOR-ID:{AUTHOR_UUID}``` |
+| Request  | Type  | Description | Active
+|---|---|---|---|
+|```{service}/posts``` | GET | As a local author, see all public and foreign public posts. As a remote user, only see the public posts locally on the server.|✓
+|```{service}/posts/{Post_UUID}``` | GET | View a single post.|✓
+|```{service}/posts/{Post_UUID}``` | PUT | Update a single post if the original author, or create post if Post_UUID doesn't exist.|✓
+|```{service}/posts``` | POST | Post as a local author|✓
+|```{service}/author/posts``` | GET | Get all posts as an authenticated author. If a remote user, send the request header ```X-AUTHOR-ID:{AUTHOR_UUID}``` |✓
 
 ```
 {service}/author/posts
@@ -174,10 +176,10 @@ Return 404 if not unlisted.
 
 # Comment
 
-| Request  | Type  | Description |
-|---|---|---|
-|```{service}/post/{post_uuid}/comments```|GET| View all comment for a specific post|
-|```{service}/post/{post_uuid}/comments```|POST| Post a comment to a post
+| Request  | Type  | Description | Active
+|---|---|---|--|
+|```{service}/post/{post_uuid}/comments```|GET| View all comment for a specific post|✓
+|```{service}/post/{post_uuid}/comments```|POST| Post a comment to a post|✓
 
 ```
 POST {service}/post/{post_uuid}/comments 
@@ -203,13 +205,15 @@ Send JSON as POST body
 ```
 
 # Friend
-## api/author/{author_uuid}/friends
-[GET]  
-[REMOTE, LOCAL]
-
-All author's friends.
-
+| Request  | Type  | Description | Active
+|---|---|---|--|
+|```{service}/author/{author_uuid}/friends/```|GET| View all friends of an author|✓
+|```{service}/author/{author_uuid}/friends```|POST| Ask service if anyone in list is a friend|✗
+|```{service}/author/{author_1_uuid}/friends/{author_2_uuid}```|GET| Post a comment to a post|✓
+|```{service}/friendrequest```|POST| Send a friend request in a JSON POST body.|✓
 ```
+GET {service}/author/{author_uuid}/friends/
+
 {
     "query": "friends",
     "author": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a",
@@ -222,32 +226,27 @@ All author's friends.
 }
 ```
 
-## api/author/{author_uuid}/friends/{author_uuid2}
-[GET]  
-[REMOTE, LOCAL]
-
-Checks if two local friends are friends
-* Only works for local users, remote users not implemented yet. 
-
 ```
 {
-    "query": "friends",
-    "friends": true,
-    "authors": [
-        "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a",
-        "https://young-plains-33934.herokuapp.com/api/author/275b2c25-ea14-44e3-8e6a-35ed94abcd62"
-    ]
+POST {service}/friendrequest
+JSON body
+
+	"query":"friendrequest",
+	"author": {
+		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+		"host":"http://127.0.0.1:5454/",
+		"displayName":"Greg Johnson"
+                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+	},
+	"friend": {
+		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281",
+		"host":"http://127.0.0.1:5454/",
+		"displayName":"Lara Croft",
+                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+
+	}
 }
 ```
-
-# Friend Request
-
-## api/author/{author_uuid}/following
-[GET]  
-[LOCAL]
-
-Returns an Author UUID if that Author is following the authenticated user.
-* Only works for locally authenticated users. 
 
 
 
