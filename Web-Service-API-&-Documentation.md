@@ -173,33 +173,31 @@ Return 404 if not unlisted.
 
 # Comment
 
-## /api/post/{post_uuid}/comments
-[GET]  
-[REMOTE, LOCAL]
-
-GET: View all comments for a post.
+| Request  | Type  | Description |
+|---|---|---|
+|```{service}/post/{post_uuid}/comments```|GET| View all comment for a specific post|
+|```{service}/post/{post_uuid}/comments```|POST| Post a comment to a post
 
 ```
+POST {service}/post/{post_uuid}/comments 
+Send JSON as POST body
+
 {
-    "query": "comments",
-    "comments": [
-        {
-            "author": {
-                "id": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
-                "host": "https://young-plains-33934.herokuapp.com/api/",
-                "displayName": "johndoe",
-                "github": null,
-                "url": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
-                "firstName": "john",
-                "lastName": "doe"
-            },
-            "comment": "yep",
-            "contentType": "text/plain",
-            "published": "2019-03-21T21:31:01.036117Z",
-            "id": "8df55396-41da-42b1-b97b-6e8d72dcb9b0"
-        },
-     ...
-    ]
+	"query": "addComment",
+	"post":"https://cmput404group10.herokuapp.com/api/posts/3e1d157e-821f-4b37-93af-29a229838f84",
+	"comment":{
+	    "author":{
+                   "id":"https://cmput404group10.herokuapp.com/api/author/1eecf55f-6ac4-466f-9083-e83df2b84abc",
+		   "host":"https://cmput404group10.herokuapp.com/api/",
+		   "displayName":"Greg Johnson",
+                   "url":"https://cmput404group10.herokuapp.com/api/author/1eecf55f-6ac4-466f-9083-e83df2b84abc",
+		   "github": "http://github.com/gjohnson"
+	   },
+	   "comment":"Sick Olde English",
+	   "contentType":"text/markdown",
+	   "published":"2019-04-02T00:28:59.098936Z",
+	   "id":"3e1d157e-821f-4b37-93af-29a229838f84"
+	}
 }
 ```
 
