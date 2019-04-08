@@ -259,18 +259,17 @@ JSON body
 
 	"query":"friendrequest",
 	"author": {
-		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
-		"host":"http://127.0.0.1:5454/",
-		"displayName":"Greg Johnson"
-                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
-	},
-	"friend": {
-		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281",
-		"host":"http://127.0.0.1:5454/",
-		"displayName":"Lara Croft",
-                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
-
-	}
+            "id": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce",
+            "host": "https://young-plains-33934.herokuapp.com/api/",
+            "displayName": "johndoe",
+            "url": "https://young-plains-33934.herokuapp.com/api/author/4dfcf759-73bf-4433-81ac-ee42bf57b1ce"
+        },
+       "friend": {
+            "id": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a",
+            "host": "https://young-plains-33934.herokuapp.com/api/",
+            "displayName": "Prince123",
+            "url": "https://young-plains-33934.herokuapp.com/api/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a"
+       },
 }
 ```
 
