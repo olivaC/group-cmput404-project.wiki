@@ -3,6 +3,8 @@
         * [Authorizing New Local Users](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#authorizing-new-local-users)
         * [Adding a Remote Server](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#adding-a-remote-server)
         * [Limit Remote Server Access](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#limit-remote-server-access)
+        * [Restrict Remote Server to Retrieve Posts](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#limit-remote-server-access)
+        * [Restrict Remote Server to Retrieve Images](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#restrict-remote-server-to-retrieve-images)
         * [Remove Remote Server ](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#remove-remote-server-access)
 * [Web Service API](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#web-service-api)
     * [Author](https://github.com/olivaC/group-cmput404-project/wiki/Web-Service-API-&-Documentation#author)
