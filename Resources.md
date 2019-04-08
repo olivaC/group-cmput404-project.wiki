@@ -15,6 +15,19 @@
 [Django REST Swagger](https://django-rest-swagger.readthedocs.io/en/latest/) - /api endpoint map  
 [PyGitHub](https://github.com/PyGithub/PyGithub) - Retrieve GitHub activity  
 [Django Markdown](https://www.youtube.com/watch?v=hfVY4_Ebo00) - Django Markdown for posts
+[urllib](https://docs.python.org/3/library/urllib.html) - Parse URLs  
+[User passes test](https://stackoverflow.com/a/42658746) - Django decorator by [afilardo](https://stackoverflow.com/users/4135382/afilardo)  
+[Base64](https://docs.python.org/3/library/base64.html) - For image processing  
+[Pytz](http://pytz.sourceforge.net/) - Timezone differentiation  
+[DateTime](https://docs.python.org/3.5/library/datetime.html) - Python Dates  
+[Django User Factory](https://factoryboy.readthedocs.io/en/latest/recipes.html) - For model tests 
+[Custom permission class](https://stackoverflow.com/a/37649438) - API check if GET or POST by [Rahul Gupta](https://stackoverflow.com/users/4921103/rahul-gupta)  
+[Retry request](https://stackoverflow.com/a/35504626) - Retry get requests by [datashaman](https://stackoverflow.com/users/401467/datashaman)  
+[Convert String to boolean](https://stackoverflow.com/a/715468) - By [Brian R. Bondy](https://stackoverflow.com/users/3153/brian-r-bondy)  
+
+
+
+
 
 
  
