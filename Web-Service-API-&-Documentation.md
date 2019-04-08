@@ -37,6 +37,16 @@
 - Go to Users and uncheck the ```Active``` field for the remote server.
 - Save
 
+### Restrict Remote Server to Retrieve Posts
+- Go to the Servers and choose the remote server
+- Check "No posts"
+- Save
+
+### Restrict Remote Server to Retrieve Images
+- Go to the Servers and choose the remote server
+- Check "No images"
+- Save
+
 ### Remove Remote Server Access
 - Go to Users and delete the user for the remote server.
 
