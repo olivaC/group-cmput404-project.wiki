@@ -4,6 +4,8 @@
 [SQLite](https://www.sqlite.org/index.html) - Development Database  
 [PostgreSQL](https://www.postgresql.org/) - Production Database 
 [Heroku](https://www.heroku.com/) - Application Host
+[Selenium](https://selenium-python.readthedocs.io/) - End to end testing  
+
 
 # Other Resources
 [SB Admin 2 - Bootstrap theme](https://startbootstrap.com/themes/sb-admin-2/) - Front end application theme  
@@ -11,7 +13,6 @@
 [Set different heroku config for Travis CI](https://github.com/heroku/django-heroku/issues/39#issuecomment-471946953) - By [Github user - janhh](https://github.com/janhh)  
 [Django and Static Assets](https://devcenter.heroku.com/articles/django-assets) - To serve static files in Heroku  
 [Django REST Swagger](https://django-rest-swagger.readthedocs.io/en/latest/) - /api endpoint map  
-[Selenium](https://selenium-python.readthedocs.io/) - End to end testing  
 [PyGitHub](https://github.com/PyGithub/PyGithub) - Retrieve GitHub activity  
 
 
