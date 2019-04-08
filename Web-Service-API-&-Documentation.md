@@ -222,7 +222,7 @@ Send JSON as POST body
 |---|---|---|--|
 |```{service}/author/{author_uuid}/friends/```|GET| View all friends of an author|✓
 |```{service}/author/{author_uuid}/friends```|POST| Ask service if anyone in list is a friend|✓
-|```{service}/author/{author_1_uuid}/friends/{author_2_uuid}```|GET| Post a comment to a post|✓ (locally)
+|```{service}/author/{author_1_uuid}/friends/{author_2_uuid}```|GET| Ask if 2 authors are friends|✓ 
 |```{service}/friendrequest```|POST| Send a friend request in a JSON POST body.|✓
 ```
 GET {service}/author/{author_uuid}/friends/
@@ -236,6 +236,19 @@ GET {service}/author/{author_uuid}/friends/
         "https://young-plains-33934.herokuapp.com/api/author/70a46dcc-7e0a-4301-96c8-e9915965f08e"
     ],
     "count": 3
+}
+```
+
+```
+GET {service}/author/{author_1_uuid}/friends/{author_2_uuid}
+
+{
+    "query": "friends",
+    "friends": true,
+    "authors": [
+        "https://young-plains-33934.herokuapp.com/author/275b2c25-ea14-44e3-8e6a-35ed94abcd62",
+        "https://young-plains-33934.herokuapp.com/author/0d875c5d-d6d4-4a8c-a185-5446b24c880a"
+    ]
 }
 ```
 
