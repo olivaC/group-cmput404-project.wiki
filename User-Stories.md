@@ -2,9 +2,9 @@
 1. - [x] As an author I want to make posts.
 1. - [x] As an author, posts I create can link to images.
 1. - [x] As an author, posts I create be private to me
-1. - [x] As an author, posts I create be private to another author **(except remote)**
+1. - [ ] As an author, posts I create be private to another author **(except remote)**
 1. - [x] As an author, posts I create be private to my friends
-1. - [x] As an author, posts I create be private to friends of friends **(except remote)**
+1. - [ ] As an author, posts I create be private to friends of friends **(except remote)**
 1. - [x] As an author, posts I create be private to only friends on my host
 1. - [x] As an author, posts I create can be public
 1. - [x] As an author, posts I make can be in simple plain text
