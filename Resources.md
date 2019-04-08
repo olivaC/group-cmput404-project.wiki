@@ -14,6 +14,7 @@
 [Django and Static Assets](https://devcenter.heroku.com/articles/django-assets) - To serve static files in Heroku  
 [Django REST Swagger](https://django-rest-swagger.readthedocs.io/en/latest/) - /api endpoint map  
 [PyGitHub](https://github.com/PyGithub/PyGithub) - Retrieve GitHub activity  
+[Django Markdown](https://www.youtube.com/watch?v=hfVY4_Ebo00) - Django Markdown for posts
 
 
  
