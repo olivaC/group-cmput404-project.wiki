@@ -3,7 +3,7 @@
 [Django Rest Framework](https://www.django-rest-framework.org/) - Expose Django models in an API   
 [SQLite](https://www.sqlite.org/index.html) - Development Database  
 [PostgreSQL](https://www.postgresql.org/) - Production Database 
-[Heroku](https://www.heroku.com/) - Application Host
+[Heroku](https://www.heroku.com/) - Application Host  
 [Selenium](https://selenium-python.readthedocs.io/) - End to end testing  
 
 
