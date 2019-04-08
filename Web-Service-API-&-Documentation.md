@@ -109,7 +109,7 @@
 
 | Request  | Type  | Description | Active
 |---|---|---|---|
-|```{service}/posts``` | GET | As a local author, see all public and foreign public posts. As a remote user, only see the public posts locally on the server.|✓
+|```{service}/posts``` | GET | As a local author, see all public and foreign public posts. As a remote user, only see the public posts locally on the server.  If a remote user, send the request header X-AUTHOR-ID:{AUTHOR_UUID}|✓
 |```{service}/posts/{Post_UUID}``` | GET | View a single post.|✓
 |```{service}/posts/{Post_UUID}``` | PUT | Update a single post if the original author, or create post if Post_UUID doesn't exist.|✓
 |```{service}/posts``` | POST | Post as a local author|✓
