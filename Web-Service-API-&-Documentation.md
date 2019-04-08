@@ -221,8 +221,8 @@ Send JSON as POST body
 | Request  | Type  | Description | Active
 |---|---|---|--|
 |```{service}/author/{author_uuid}/friends/```|GET| View all friends of an author|✓
-|```{service}/author/{author_uuid}/friends```|POST| Ask service if anyone in list is a friend|✗
-|```{service}/author/{author_1_uuid}/friends/{author_2_uuid}```|GET| Post a comment to a post|✓
+|```{service}/author/{author_uuid}/friends```|POST| Ask service if anyone in list is a friend|✓
+|```{service}/author/{author_1_uuid}/friends/{author_2_uuid}```|GET| Post a comment to a post|✓ (locally)
 |```{service}/friendrequest```|POST| Send a friend request in a JSON POST body.|✓
 ```
 GET {service}/author/{author_uuid}/friends/
